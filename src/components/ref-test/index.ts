@@ -1,0 +1,1 @@
+export { RefTest } from './component';

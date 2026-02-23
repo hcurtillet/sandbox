@@ -1,0 +1,1 @@
+export { CounterSimple } from './component';
