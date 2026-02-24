@@ -11,6 +11,7 @@ import { VirtualList } from '@/components/virtual-list';
 import { BiebogTest } from '@/components/biebog-test';
 import { RefTest } from '@/components/ref-test';
 import { ContextTest } from '@/components/context-test';
+import { Astro } from '@components/astro';
 
 function App() {
     return (
@@ -18,7 +19,7 @@ function App() {
             className="App"
             style={{ padding: '2rem', width: '100%', height: '100vh' }}>
             <h1>Hello CodeSandbox</h1>
-            <ContextTest />
+            <Astro />
             {/* <FormPage /> */}
             {/* <Counter />
             <Context />
